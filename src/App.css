@@ -1,0 +1,45 @@
+*{
+    font-family: 'Raleway';
+}
+#mainBox{
+    width: 70dvw;
+    min-width: 20rem;
+    max-width: 90dvw;
+    height: fit-content;
+    /* position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%); */
+}
+.main{
+    width: 100dvw;
+    height: 100dvh;
+}
+input , select {
+    cursor: pointer;
+}
+ol {
+    cursor: pointer;
+    margin: 0;
+}
+#dataBox{
+    width: 80dvw;
+    min-width: 24rem;
+    max-width: 90dvw;
+    max-height: 20rem;
+    overflow: scroll;
+    overflow-x: hidden;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 1rem;
+    scrollbar-width: none;
+    background-color: rgba(255, 255, 255, .6);
+    resize: both;
+}
+
+
+@media (max-width:720px) {
+    #dataBox{
+        grid-template-columns: 1fr;
+    }
+}
